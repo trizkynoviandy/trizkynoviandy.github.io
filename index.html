@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Teuku Rizky Noviandy's Portfolio</title>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teuku Rizky Noviandy | Lecturer and researcher</title>
+    <meta name="description" content="Teuku Rizky Noviandy, lecturer in Information Systems at Universitas Abulyatama. Research in machine learning, QSAR/QSRR modeling, cheminformatics and explainable AI.">
+    <link rel="canonical" href="https://trizkynoviandy.github.io/">
     <!-- Open Graph / Social Preview -->
     <meta property="og:title" content="Teuku Rizky Noviandy - Portfolio">
     <meta property="og:description" content="Lecturer in the Department of Information Systems, Universitas Abulyatama. Research focus on QSRR/QSAR modeling, machine learning, cheminformatics, and explainable AI.">
@@ -15,893 +16,374 @@
     <meta name="twitter:title" content="Teuku Rizky Noviandy - Portfolio">
     <meta name="twitter:description" content="Lecturer in the Department of Information Systems, Universitas Abulyatama. Research focus on QSRR/QSAR modeling, machine learning, cheminformatics, and explainable AI.">
     <meta name="twitter:image" content="https://trizkynoviandy.github.io/images/profile.jpg">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Lexend:wght@500;600;700&display=swap" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
-    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.1/css/academicons.min.css"> -->
-        <style>
-        html {
-            scroll-behavior: smooth;
-        }
-        :root {
-            --accent: #0d9488;       /* teal */
-            --accent-dark: #0f766e;
-            --accent-light: #ccfbf1;
-        }
-        body {
-            font-family: 'Open Sans', sans-serif;
-        }
-        strong {
-            color: #494E52;
-        }
-        h1, h2, h3, h4, h5, h6 {
-            color: #494E52;
-            font-family: 'Lexend', sans-serif;
-        }
-        h2 {
-            position: relative;
-            padding-bottom: 0.5rem;
-        }
-        h2::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 48px;
-            height: 4px;
-            background: var(--accent);
-            border-radius: 2px;
-        }
-        #about h2::after,
-        #cv h2::after,
-        #teaching h2::after,
-        #research h2::after,
-        #statistics h2::after,
-        #publications h2::after {
-            left: 0;
-            transform: none;
-        }
-        #about h2, #cv h2, #teaching h2, #research h2, #statistics h2, #publications h2 {
-            text-align: left !important;
-        }
-        /* Accent color overrides */
-        a.text-blue-500, .text-blue-500 {
-            color: var(--accent) !important;
-        }
-        a.text-blue-500:hover, #nav-menu a:hover, aside a:hover {
-            color: var(--accent-dark) !important;
-        }
-        aside a:hover {
-            background-color: var(--accent-light) !important;
-        }
-        #theme-toggle:hover, #menu-toggle:hover {
-            color: var(--accent) !important;
-        }
-        .toggle-btn {
-            color: var(--accent) !important;
-        }
-        @media (min-width: 768px) {
-            main {
-                margin-left: 25%; /* Adjust according to sidebar width */
-            }
-        }
-        .icon-size {
-            width: 24px;
-            height: 24px;
-        }
-        .custom-list {
-            padding-left: 1.5rem; /* Add left padding to bullet points */
-        }
-        .padded-box {
-            padding: 20px; /* Add padding to box sections */
-        }
-        footer {
-            background-color: #2d3748;
-            color: white;
-            text-align: center;
-            padding: 1rem;
-            position: relative;
-            width: calc(100% - 25%);
-            margin-left: auto;
-        }
-        @media (max-width: 768px) {
-            aside {
-                position: relative;
-                width: 100%;
-                margin-bottom: 1rem;
-            }
-            main {
-                margin-left: 0;
-                padding: 1rem; /* reduce padding on mobile */
-            }
-            footer {
-                width: 100%;
-                margin-left: 0;
-            }
-            /* Tighten section padding on mobile */
-            .padded-box {
-                padding-left: 1rem !important;
-                padding-right: 1rem !important;
-            }
-            /* CV table: allow text wrapping on mobile */
-            #cv table td.whitespace-nowrap {
-                white-space: normal;
-                width: auto;
-            }
-            /* Aside: collapse social links to icon grid on mobile */
-            .social-icon span { display: none; }
-            .aside-links {
-                display: grid !important;
-                grid-template-columns: repeat(5, 1fr);
-                gap: 0.5rem;
-                justify-items: center;
-            }
-            .aside-links a {
-                padding: 0.5rem;
-                justify-content: center;
-            }
-            /* Research cards: single column on small screens */
-            #research .grid {
-                grid-template-columns: 1fr !important;
-            }
-            /* Stats charts: stack vertically */
-            #statistics .grid {
-                grid-template-columns: 1fr !important;
-            }
-            /* Reduce heading sizes on mobile */
-            h2.text-3xl { font-size: 1.35rem !important; }
-            h3.text-2xl { font-size: 1.1rem !important; }
-            h1.text-2xl { font-size: 1.1rem !important; }
-            /* About text */
-            #about p {
-                font-size: 0.875rem;
-                line-height: 1.6;
-            }
-            #cv table td {
-                font-size: 0.85rem;
-                padding-top: 0.4rem;
-                padding-bottom: 0.4rem;
-            }
-            /* Publications search bar */
-            #pub-search, #pub-year-filter {
-                font-size: 0.85rem;
-                padding: 0.4rem 0.6rem;
-            }
-            /* Publication list items */
-            #publications-container li {
-                font-size: 0.85rem;
-            }
-                flex-wrap: wrap;
-                gap: 0.25rem;
-            }
-        }
-        #nav-menu li:not(:last-child) {
-            border-right: 1px solid rgba(128, 128, 128, 0.5);
-            padding-right: 10px;
-        }
-
-        /* Dark mode */
-        html.dark body {
-            background-color: #1a202c;
-            color: #e2e8f0;
-        }
-        html.dark header,
-        html.dark aside,
-        html.dark section,
-        html.dark .bg-white {
-            background-color: #2d3748;
-        }
-        html.dark h1, html.dark h2, html.dark h3,
-        html.dark h4, html.dark h5, html.dark h6,
-        html.dark strong {
-            color: #f7fafc;
-        }
-        html.dark p, html.dark li, html.dark span {
-            color: #cbd5e0;
-        }
-        html.dark .text-gray-600, html.dark .text-gray-700 {
-            color: #a0aec0 !important;
-        }
-        html.dark a.text-blue-500, html.dark a.text-blue-500 span, html.dark .text-blue-500 {
-            color: #2dd4bf !important;
-        }
-        html.dark #publications-container a.text-blue-500 {
-            color: #2dd4bf !important;
-        }
-        html.dark aside a:hover {
-            background-color: #134e4a !important;
-        }
-        html.dark h2::after {
-            background: #2dd4bf;
-        }
-        html.dark .bg-gray-100 {
-            background-color: #1a202c;
-        }
-        html.dark .bg-gray-200 {
-            background-color: #4a5568;
-        }
-        html.dark .border, html.dark .border-b {
-            border-color: #4a5568;
-        }
-        html.dark #theme-toggle i {
-            color: #f7fafc;
-        }
-        html.dark #pub-search,
-        html.dark #pub-year-filter {
-            background-color: #2d3748;
-            color: #e2e8f0;
-            border-color: #4a5568;
-        }
-        html.dark #pub-year-filter option {
-            background-color: #2d3748;
-            color: #e2e8f0;
-        }
-        html.dark .metric-value { color: #2dd4bf; }
-        html.dark .metric-label { color: #94a3b8; }
-        html.dark #statistics .rounded-xl {
-            background-color: #134e4a !important;
-        }
-            border-color: #4a5568;
-        }
-        html.dark #cv .rounded-full {
-            border-color: #2d3748 !important;
-        }
-        html.dark #teaching span {
-            background-color: #134e4a !important;
-            color: #2dd4bf !important;
-        }
-
-        .text-justify {
-            text-align: justify;
-        }
-        .fade-in {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.5s ease, transform 0.5s ease;
-        }
-        .fade-in.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* CV stacked layout */
-        .cv-item {
-            display: flex;
-            flex-direction: column;
-            gap: 0.1rem;
-        }
-        .cv-year {
-            font-size: 0.8rem;
-            font-weight: 600;
-            color: var(--accent);
-        }
-        .cv-title {
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: #1f2937;
-        }
-        html.dark .cv-title { color: #f1f5f9; }
-        .cv-place {
-            font-size: 0.85rem;
-            color: #6b7280;
-        }
-
-        #publicationChart {
-            max-width: 100%;
-        }
-
-        /* Reading progress bar */
-        #progress-bar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 3px;
-            width: 0%;
-            background: linear-gradient(to right, var(--accent), #2dd4bf);
-            z-index: 9999;
-            transition: width 0.1s linear;
-        }
-
-        /* Back-to-top button */
-        #back-to-top {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            width: 44px;
-            height: 44px;
-            border-radius: 50%;
-            background: var(--accent);
-            color: white;
-            border: none;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 12px rgba(13,148,136,0.35);
-            opacity: 0;
-            transform: translateY(12px);
-            transition: opacity 0.3s ease, transform 0.3s ease;
-            z-index: 999;
-        }
-        #back-to-top.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-        #back-to-top:hover {
-            background: var(--accent-dark);
-        }
-
-        /* Impact metrics widget */
-        #metrics-widget {
-            margin-top: 1rem;
-            padding: 0.75rem;
-            border-radius: 0.75rem;
-            background: var(--accent-light);
-        }
-        html.dark #metrics-widget {
-            background: #134e4a;
-        }
-        .metric-item {
-            text-align: center;
-            flex: 1;
-        }
-        .metric-value {
-            font-family: 'Lexend', sans-serif;
-            font-size: 1.4rem;
-            font-weight: 700;
-            color: var(--accent-dark);
-            line-height: 1.2;
-        }
-        html.dark .metric-value { color: #2dd4bf; }
-        .metric-label {
-            font-size: 0.65rem;
-            color: #6b7280;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-        html.dark .metric-label { color: #94a3b8; }
-        .metric-divider {
-            width: 1px;
-            background: rgba(13,148,136,0.2);
-            align-self: stretch;
-        }
-
-        /* Custom scrollbar */
-        ::-webkit-scrollbar { width: 6px; }
-        ::-webkit-scrollbar-track { background: #f1f5f9; }
-        ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
-        ::-webkit-scrollbar-thumb:hover { background: var(--accent-dark); }
-
-        /* Social icon hover — subtle only */
-        .social-icon {
-            transition: color 0.2s ease;
-        }
-        .social-icon:hover {
-            color: var(--accent) !important;
-        }
-
-        /* Active nav link */
-        #nav-menu a.nav-active {
-            color: var(--accent) !important;
-            font-weight: 700;
-        }
-
-        /* Shadow & border accent variants */
-        #about {
-            border-left: 4px solid var(--accent);
-            box-shadow: 0 4px 24px rgba(13,148,136,0.10), 0 1px 4px rgba(0,0,0,0.06);
-        }
-        #publications {
-            box-shadow: 0 8px 32px rgba(13,148,136,0.10), 0 1px 4px rgba(0,0,0,0.06);
-        }
-        #statistics {
-            border-left: 4px solid var(--accent);
-        }
-        @media print {
-            header, footer, #theme-toggle, #menu-toggle, #pub-search, #pub-year-filter,
-            .toggle-btn, #statistics, #publications canvas {
-                display: none !important;
-            }
-            body {
-                background: white !important;
-                color: black !important;
-            }
-            aside, main, section, .bg-white, .bg-gray-100, .bg-gray-200 {
-                background: white !important;
-                box-shadow: none !important;
-                color: black !important;
-            }
-            aside {
-                position: static !important;
-                width: 100% !important;
-            }
-            main {
-                margin-left: 0 !important;
-            }
-            section {
-                page-break-inside: avoid;
-                margin-bottom: 0.5rem !important;
-                padding: 0.5rem !important;
-            }
-            #publications-container ul {
-                display: block !important;
-            }
-            a {
-                color: black !important;
-                text-decoration: none !important;
-            }
-        }
-
-    </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f8fa;--panel:#fff;--ink:#102a43;--soft:#52667a;--line:#d5dfe8;--teal:#0b7a75;--mark:#e8a317}
+:root.dark{--bg:#0e1c2b;--panel:#152638;--ink:#e8f0f7;--soft:#a3b5c6;--line:#2b4157;--teal:#45cfc4;--mark:#ffc247}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.6 'Source Sans 3',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1;font-weight:700}
+a{color:inherit;text-underline-offset:3px}
+a:hover{color:var(--teal)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+ul{list-style:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.5rem}
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:1.5rem;min-height:4rem}
+.brand{font:700 1.1rem 'Bricolage Grotesque',sans-serif;text-decoration:none;margin-right:auto}
+nav ul{display:flex;gap:1.5rem}
+nav a{text-decoration:none;color:var(--soft)}
+.icon{background:none;border:0;color:var(--ink);font-size:1.1rem;cursor:pointer;padding:.4rem}
+#menu{display:none}
+.hero{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;padding-top:4.5rem}
+h1{font-size:clamp(2.5rem,7vw,4.75rem);letter-spacing:-.025em}
+.lead{font-size:1.25rem;color:var(--soft);max-width:36rem;margin-top:1.25rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.btn{font:600 1rem 'Source Sans 3',sans-serif;padding:.65rem 1.2rem;border-radius:6px;border:1.5px solid var(--ink);background:none;color:var(--ink);text-decoration:none;cursor:pointer}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn.solid:hover{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+.hero img{width:200px;height:200px;object-fit:cover;border-radius:50%;background:var(--line)}
+figure{margin-top:3.5rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.5rem}
+figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem}
+figcaption h2{font-size:1.3rem}
+figcaption p{color:var(--soft);font-size:.95rem}
+.metrics{display:flex;gap:2rem}
+.metrics dd{font:700 2rem/1.1 'Bricolage Grotesque',sans-serif;font-variant-numeric:tabular-nums}
+.metrics dt{color:var(--soft);font-size:.95rem}
+#chart{display:block;width:100%;height:220px;margin-top:1rem;overflow:visible}
+#chart text{fill:var(--soft);font-size:14px;text-anchor:middle}
+#chart .trace{fill:none;stroke:var(--teal);stroke-width:2.5;stroke-linejoin:round}
+#chart .area{fill:var(--teal);opacity:.09}
+#chart .axis{stroke:var(--line)}
+#chart g{cursor:pointer;outline:none}
+#chart g rect{fill:transparent}
+#chart g circle{fill:var(--panel);stroke:var(--teal);stroke-width:2.5}
+#chart g:hover circle,#chart g:focus-visible circle,#chart g[aria-pressed=true] circle{fill:var(--mark);stroke:var(--mark)}
+#chart g:focus-visible rect{stroke:var(--teal);stroke-width:2}
+section{display:grid;grid-template-columns:220px minmax(0,1fr);gap:2rem;padding-top:5.5rem}
+section>h2{font-size:1.75rem}
+.prose{max-width:40rem}
+.prose p+p{margin-top:1rem}
+.areas li{padding:1.25rem 0;border-top:1px solid var(--line)}
+.areas li:first-child,.cv li:first-child{border-top:0;padding-top:0}
+.areas h3{font-size:1.35rem}
+.areas p{color:var(--soft)}
+.cv-cols{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.cv-cols h3{font-size:1.15rem;margin-bottom:1.25rem}
+.cv{border-left:2px solid var(--line)}
+.cv li{position:relative;padding:0 0 1.5rem 1.25rem}
+.cv li::before{content:'';position:absolute;left:-7px;top:.4rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--teal)}
+.cv li.now::before{background:var(--teal)}
+.cv li:first-child::before{top:.3rem}
+.cv strong{display:block;line-height:1.35}
+.cv span{display:block;color:var(--soft);font-size:.95rem}
+.courses{display:grid;grid-template-columns:1fr 1fr;column-gap:2.5rem;align-items:start}
+.courses details{border-bottom:1px solid var(--line)}
+.courses summary{display:flex;justify-content:space-between;gap:1rem;padding:.75rem 0;cursor:pointer;list-style:none}
+.courses summary::-webkit-details-marker{display:none}
+.courses summary::after{content:'+';color:var(--teal);font-size:1.35rem;line-height:1.2}
+.courses details[open] summary{font-weight:600}
+.courses details[open] summary::after{content:'−'}
+.courses summary:hover{color:var(--teal)}
+.courses p{color:var(--soft);padding:0 2rem .9rem 0}
+.filters{display:flex;gap:.75rem;margin-bottom:1rem}
+input,select{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:.55rem .8rem}
+input{flex:1;min-width:0}
+#list li{padding:1.1rem 0;border-bottom:1px solid var(--line)}
+#list h3{font:600 1.15rem/1.4 'Source Sans 3',sans-serif}
+#list p{color:var(--soft);font-size:.95rem}
+#list p strong{color:var(--ink)}
+#more{margin-top:1.5rem}
+.links{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:1.5rem;max-width:40rem;font-size:.95rem}
+.links a{display:inline-flex;align-items:center;gap:.4rem;padding:.2rem 0;text-decoration:none;color:var(--soft)}
+.links a:hover{color:var(--teal)}
+.links i{color:var(--teal)}
+footer{margin-top:6rem;border-top:1px solid var(--line);padding:2rem 0;color:var(--soft);font-size:.95rem}
+[hidden]{display:none!important}
+@media (max-width:760px){
+  #menu{display:block}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--panel);border-bottom:1px solid var(--line);padding:1rem 1.5rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.75rem}
+  .hero{grid-template-columns:1fr;padding-top:2.5rem}
+  .hero img{width:120px;height:120px;order:-1}
+  section{grid-template-columns:1fr;gap:1.5rem;padding-top:4rem}
+  .cv-cols{grid-template-columns:1fr}
+  .courses{grid-template-columns:1fr}
+  figure{padding:1rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:no-preference){
+  #chart .trace.draw{stroke-dasharray:1;animation:draw 1.6s ease-out both}
+  @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+}
+@media print{header,figure,.filters,.actions,#more{display:none}}
+</style>
 </head>
-<body class="bg-gray-100 text-gray-900">
-    <div id="progress-bar"></div>
-    <button id="back-to-top" title="Back to top" aria-label="Back to top">
-        <i class="fa-solid fa-arrow-up text-sm"></i>
-    </button>
-    <header class="bg-white shadow-md sticky top-0 z-50">
-        <nav class="w-full px-4 py-4 flex justify-between items-center">
-            <h1 class="text-2xl font-bold">Teuku Rizky Noviandy</h1>
-        
-            <button id="menu-toggle" class="md:hidden text-gray-900 focus:outline-none hidden">
-                ☰
-            </button>
-    
-            <ul id="nav-menu" class="hidden md:flex space-x-4 ml-auto items-center">
-                <li><a href="#about" class="hover:text-blue-500">About</a></li>
-                <li><a href="#cv" class="hover:text-blue-500">CV</a></li>
-                <li><a href="#teaching" class="hover:text-blue-500">Teaching</a></li>
-                <li><a href="#research" class="hover:text-blue-500">Research Interest</a></li>
-                <li><a href="#publications" class="hover:text-blue-500">Publications</a></li>
-            </ul>
-            <button id="theme-toggle" class="ml-4 text-gray-900 focus:outline-none" title="Toggle dark mode">
-                <i id="theme-icon" class="fa-solid fa-moon"></i>
-            </button>
-        </nav>
-    </header>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top">Teuku Rizky Noviandy</a>
+  <nav id="nav" aria-label="Main"><ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#cv">CV</a></li>
+    <li><a href="#teaching">Teaching</a></li>
+    <li><a href="#publications">Publications</a></li>
+  </ul></nav>
+  <button class="icon" id="theme" aria-label="Toggle dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+  <button class="icon" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+</div></header>
 
-    <div class="flex flex-col md:flex-row min-h-screen">
-        <aside class="w-full md:w-1/4 bg-white shadow-md p-6 md:fixed md:h-full md:overflow-y-auto">
-            <div class="text-center">
-                <img src="images/profile.jpg" alt="Profile Picture" loading="lazy" class="w-20 h-20 rounded-full shadow-lg mx-auto mb-2">
-                <h2 class="text-lg font-semibold mb-1">Teuku Rizky Noviandy</h2>
-                <p class="italic text-gray-600 pb-1" style="font-size:0.72rem;">Lecturer in the Department of Information Systems, Universitas Abulyatama</p>
-                <p class="text-gray-600 mb-3" style="font-size:0.72rem;">Aceh, Indonesia</p>
-
-                <hr class="border-gray-200 mb-3">
-
-                <div class="aside-links mt-2" style="display: flex; flex-direction: column; gap: 0.1rem;">
-                    <a href="mailto:rizky_si@abulyatama.ac.id" class="social-icon flex items-center gap-2 px-2 py-1.5 rounded-lg text-gray-600 hover:bg-gray-100" title="Email" style="font-size:0.78rem;">
-                        <i class="fa-solid fa-envelope w-4 text-center text-xs"></i><span>Email</span>
-                    </a>
-                    <a href="https://github.com/trizkynoviandy" class="social-icon flex items-center gap-2 px-2 py-1.5 rounded-lg text-gray-600 hover:bg-gray-100" target="_blank" title="GitHub" style="font-size:0.78rem;">
-                        <i class="fa-brands fa-github w-4 text-center text-xs"></i><span>GitHub</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/teuku-rizky-noviandy-4b609a248/" class="social-icon flex items-center gap-2 px-2 py-1.5 rounded-lg text-gray-600 hover:bg-gray-100" target="_blank" title="LinkedIn" style="font-size:0.78rem;">
-                        <i class="fa-brands fa-linkedin w-4 text-center text-xs"></i><span>LinkedIn</span>
-                    </a>
-                    <a href="https://www.scopus.com/authid/detail.uri?authorId=57215579311" class="social-icon flex items-center gap-2 px-2 py-1.5 rounded-lg text-gray-600 hover:bg-gray-100" target="_blank" title="Scopus" style="font-size:0.78rem;">
-                        <i class="fa-solid fa-book-open w-4 text-center text-xs"></i><span>Scopus</span>
-                    </a>
-                    <a href="https://www.webofscience.com/wos/author/record/GQQ-6148-2022" class="social-icon flex items-center gap-2 px-2 py-1.5 rounded-lg text-gray-600 hover:bg-gray-100" target="_blank" title="Web of Science" style="font-size:0.78rem;">
-                        <i class="fa-solid fa-globe w-4 text-center text-xs"></i><span>Web of Science</span>
-                    </a>
-                    <a href="https://orcid.org/0000-0002-5779-2235" class="social-icon flex items-center gap-2 px-2 py-1.5 rounded-lg text-gray-600 hover:bg-gray-100" target="_blank" title="ORCID" style="font-size:0.78rem;">
-                        <i class="fa-brands fa-orcid w-4 text-center text-xs"></i><span>ORCID</span>
-                    </a>
-                    <a href="https://twitter.com/trizkynoviandy" class="social-icon flex items-center gap-2 px-2 py-1.5 rounded-lg text-gray-600 hover:bg-gray-100" target="_blank" title="X (Twitter)" style="font-size:0.78rem;">
-                        <i class="fa-brands fa-x-twitter w-4 text-center text-xs"></i><span>X (Twitter)</span>
-                    </a>
-                    <a href="https://www.researchgate.net/profile/Teuku-Rizky-Noviandy" class="social-icon flex items-center gap-2 px-2 py-1.5 rounded-lg text-gray-600 hover:bg-gray-100" target="_blank" title="ResearchGate" style="font-size:0.78rem;">
-                        <i class="fa-brands fa-researchgate w-4 text-center text-xs"></i><span>ResearchGate</span>
-                    </a>
-                    <a href="https://scholar.google.com/citations?user=zL10IUEAAAAJ&hl=en" class="social-icon flex items-center gap-2 px-2 py-1.5 rounded-lg text-gray-600 hover:bg-gray-100" target="_blank" title="Google Scholar" style="font-size:0.78rem;">
-                        <i class="fa-brands fa-google w-4 text-center text-xs"></i><span>Google Scholar</span>
-                    </a>
-                    <a href="https://sinta.kemdiktisaintek.go.id/authors/profile/6930810" class="social-icon flex items-center gap-2 px-2 py-1.5 rounded-lg text-gray-600 hover:bg-gray-100" target="_blank" title="SINTA" style="font-size:0.78rem;">
-                        <i class="fa-solid fa-id-badge w-4 text-center text-xs"></i><span>SINTA</span>
-                    </a>
-                </div>
-            </div>
-        </aside>
-
-        <main class="flex-1 p-8 md:ml-1/4">
-            <section id="about" class="fade-in bg-white py-8 rounded-lg shadow-md mb-8 padded-box">
-                <div class="container mx-auto">
-                    <h2 class="text-3xl font-semibold text-center mb-6">About Me</h2>
-                    <p class="text-gray-700 text-justify">
-                        I completed my master's degree in Artificial Intelligence at Universitas Syiah Kuala. Currently, I am a lecturer in the Department of Information Systems, Faculty of Engineering, at Universitas Abulyatama, Aceh Besar, Indonesia. My research primarily focuses on developing and improving QSRR and QSAR models using various machine learning algorithms. In addition to this, I am actively involved in other exciting fields such as deep learning for image recognition and forecasting, molecular docking, cheminformatics, and econometrics.
-                    </p>
-                </div>
-            </section>
-
-            <section id="cv" class="fade-in bg-white py-8 rounded-lg shadow-md mb-8 padded-box">
-                <div class="container mx-auto">
-                    <h2 class="text-3xl font-semibold mb-6">Curriculum Vitae</h2>
-                    <h3 class="text-2xl font-semibold mb-3">Education</h3>
-                    <div class="cv-list mb-6">
-                        <div class="cv-item border-b py-3">
-                            <span class="cv-year">2022 – 2024</span>
-                            <span class="cv-title">Master's in Artificial Intelligence</span>
-                            <span class="cv-place">Universitas Syiah Kuala</span>
-                        </div>
-                        <div class="cv-item border-b py-3">
-                            <span class="cv-year">2014 – 2020</span>
-                            <span class="cv-title">Bachelor's in Informatics</span>
-                            <span class="cv-place">Universitas Syiah Kuala</span>
-                        </div>
-                    </div>
-
-                    <h3 class="text-2xl font-semibold mb-3">Work Experience</h3>
-                    <div class="cv-list">
-                        <div class="cv-item border-b py-3">
-                            <span class="cv-year">2024 – Present</span>
-                            <span class="cv-title">Lecturer</span>
-                            <span class="cv-place">Universitas Abulyatama</span>
-                        </div>
-                        <div class="cv-item border-b py-3">
-                            <span class="cv-year">2023 – Present</span>
-                            <span class="cv-title">Associate Researcher</span>
-                            <span class="cv-place">PT. Graha Primera Saintifika</span>
-                        </div>
-                        <div class="cv-item border-b py-3">
-                            <span class="cv-year">2023 – Present</span>
-                            <span class="cv-title">Managing Editor</span>
-                            <span class="cv-place">PT. Heca Sentra Analitika</span>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section id="teaching" class="fade-in bg-white py-8 rounded-lg shadow-md mb-8 padded-box">
-                <div class="container mx-auto">
-                    <h2 class="text-3xl font-semibold mb-2">Teaching</h2>
-                    <p class="text-gray-600 text-sm mb-4">Department of Information Systems, Universitas Abulyatama</p>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 rounded-full text-sm font-medium" style="background-color: var(--accent-light); color: var(--accent-dark);">Data Mining</span>
-                        <span class="px-3 py-1.5 rounded-full text-sm font-medium" style="background-color: var(--accent-light); color: var(--accent-dark);">Artificial Intelligence</span>
-                        <span class="px-3 py-1.5 rounded-full text-sm font-medium" style="background-color: var(--accent-light); color: var(--accent-dark);">Information Retrieval</span>
-                        <span class="px-3 py-1.5 rounded-full text-sm font-medium" style="background-color: var(--accent-light); color: var(--accent-dark);">Digital Image Processing</span>
-                        <span class="px-3 py-1.5 rounded-full text-sm font-medium" style="background-color: var(--accent-light); color: var(--accent-dark);">Natural Language Processing</span>
-                        <span class="px-3 py-1.5 rounded-full text-sm font-medium" style="background-color: var(--accent-light); color: var(--accent-dark);">Digital Transformation</span>
-                        <span class="px-3 py-1.5 rounded-full text-sm font-medium" style="background-color: var(--accent-light); color: var(--accent-dark);">Statistics and Probability</span>
-                    </div>
-                </div>
-            </section>
-
-            <section id="research" class="fade-in bg-white py-8 rounded-lg shadow-md mb-8 padded-box">
-                <div class="container mx-auto">
-                    <h2 class="text-3xl font-semibold mb-6">Research Interests</h2>
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                        <div class="flex flex-col items-center text-center p-5 bg-gray-100 rounded-xl border hover:shadow-lg transition-shadow">
-                            <div class="w-12 h-12 flex items-center justify-center rounded-full mb-3" style="background-color: var(--accent-light);">
-                                <i data-lucide="pill" style="color: var(--accent);" class="icon-size"></i>
-                            </div>
-                            <h3 class="font-semibold mb-1">Machine Learning in Drug Discovery</h3>
-                            <p class="text-gray-600 text-sm">QSRR/QSAR modeling & molecular property prediction</p>
-                        </div>
-                        <div class="flex flex-col items-center text-center p-5 bg-gray-100 rounded-xl border hover:shadow-lg transition-shadow">
-                            <div class="w-12 h-12 flex items-center justify-center rounded-full mb-3" style="background-color: var(--accent-light);">
-                                <i data-lucide="stethoscope" style="color: var(--accent);" class="icon-size"></i>
-                            </div>
-                            <h3 class="font-semibold mb-1">Computer-Aided Diagnosis</h3>
-                            <p class="text-gray-600 text-sm">Deep learning for medical image analysis</p>
-                        </div>
-                        <div class="flex flex-col items-center text-center p-5 bg-gray-100 rounded-xl border hover:shadow-lg transition-shadow">
-                            <div class="w-12 h-12 flex items-center justify-center rounded-full mb-3" style="background-color: var(--accent-light);">
-                                <i data-lucide="lightbulb" style="color: var(--accent);" class="icon-size"></i>
-                            </div>
-                            <h3 class="font-semibold mb-1">Explainable Artificial Intelligence</h3>
-                            <p class="text-gray-600 text-sm">Interpretable & transparent ML models</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section id="statistics" class="fade-in bg-white py-8 rounded-lg shadow-md mb-8 padded-box" style="overflow: hidden;">
-                <h2 class="text-3xl font-semibold mb-6">Publication Statistics</h2>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
-                    <div style="max-width: 100%; overflow: hidden;">
-                        <p class="text-sm text-gray-500 text-center mb-2">Publications per Year</p>
-                        <canvas id="publicationChart"></canvas>
-                    </div>
-                    <div class="flex flex-col justify-center">
-                        <p class="text-sm text-gray-500 text-center mb-4">Impact Metrics <span class="text-xs">(via Semantic Scholar)</span></p>
-                        <div class="grid grid-cols-3 gap-4 text-center">
-                            <div class="p-4 rounded-xl" style="background: var(--accent-light);">
-                                <div class="metric-value" id="m-citations">—</div>
-                                <div class="metric-label mt-1">Citations</div>
-                            </div>
-                            <div class="p-4 rounded-xl" style="background: var(--accent-light);">
-                                <div class="metric-value" id="m-hindex">—</div>
-                                <div class="metric-label mt-1">h-index</div>
-                            </div>
-                            <div class="p-4 rounded-xl" style="background: var(--accent-light);">
-                                <div class="metric-value" id="m-papers">—</div>
-                                <div class="metric-label mt-1">Papers</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>   
-
-            <section id="publications" class="fade-in bg-white py-8 rounded-lg shadow-md mb-8 padded-box">
-                <h2 class="text-3xl font-semibold text-center mb-6">Publications</h2>
-                <div class="flex flex-col md:flex-row gap-4 mb-6">
-                    <input type="text" id="pub-search" placeholder="Search by title, author, or journal..." class="flex-1 border rounded-lg p-2">
-                    <select id="pub-year-filter" class="border rounded-lg p-2">
-                        <option value="">All Years</option>
-                    </select>
-                </div>
-                <p id="pub-no-results" class="text-gray-500 text-center hidden">No publications match your search.</p>
-                <div id="publications-container" class="space-y-4"></div>
-            </section>      
-            
-        </main>
+<main class="wrap" id="top">
+  <div class="hero">
+    <div>
+      <h1>Teuku Rizky Noviandy</h1>
+      <p class="lead">Lecturer in Information Systems at Universitas Abulyatama, Aceh. I build machine learning models for drug discovery and explain how they reach their answers.</p>
+      <div class="actions">
+        <a class="btn solid" href="#publications">Read my publications</a>
+        <a class="btn" href="mailto:rizky_si@abulyatama.ac.id">Email me</a>
+      </div>
+      <ul class="links" aria-label="Profiles">
+          <li><a href="https://github.com/trizkynoviandy" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/teuku-rizky-noviandy-4b609a248/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a></li>
+          <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57215579311" target="_blank" rel="noopener"><i class="fa-solid fa-book-open" aria-hidden="true"></i>Scopus</a></li>
+          <li><a href="https://www.webofscience.com/wos/author/record/GQQ-6148-2022" target="_blank" rel="noopener"><i class="fa-solid fa-globe" aria-hidden="true"></i>Web of Science</a></li>
+          <li><a href="https://orcid.org/0000-0002-5779-2235" target="_blank" rel="noopener"><i class="fa-brands fa-orcid" aria-hidden="true"></i>ORCID</a></li>
+          <li><a href="https://twitter.com/trizkynoviandy" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i>X (Twitter)</a></li>
+          <li><a href="https://www.researchgate.net/profile/Teuku-Rizky-Noviandy" target="_blank" rel="noopener"><i class="fa-brands fa-researchgate" aria-hidden="true"></i>ResearchGate</a></li>
+          <li><a href="https://scholar.google.com/citations?user=zL10IUEAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-brands fa-google" aria-hidden="true"></i>Google Scholar</a></li>
+          <li><a href="https://sinta.kemdiktisaintek.go.id/authors/profile/6930810" target="_blank" rel="noopener"><i class="fa-solid fa-id-badge" aria-hidden="true"></i>SINTA</a></li>
+    </ul>
     </div>
+    <img src="images/profile.jpg" alt="Portrait of Teuku Rizky Noviandy" width="200" height="200">
+  </div>
 
-    <footer>
-        &copy; 2026 Teuku Rizky Noviandy. All rights reserved.
-        <p id="last-updated" class="text-sm text-gray-300 mt-1"></p>
-    </footer>
+  <figure>
+    <figcaption>
+      <div><h2>Publications by year</h2><p>Drawn as a chromatogram. Select a peak to see that year's papers.</p></div>
+      <dl class="metrics">
+        <div><dt>Citations</dt><dd id="m-citations">—</dd></div>
+        <div><dt>h-index</dt><dd id="m-hindex">—</dd></div>
+        <div><dt>Papers</dt><dd id="m-papers">—</dd></div>
+      </dl>
+    </figcaption>
+    <svg id="chart" role="group" aria-label="Publications per year"></svg>
+    <p style="color:var(--soft);font-size:.85rem;text-align:right">Metrics from Semantic Scholar</p>
+  </figure>
 
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            lucide.createIcons();
+  <section id="about">
+    <h2>About</h2>
+    <div class="prose">
+      <p>I completed my master's degree in Artificial Intelligence at Universitas Syiah Kuala, where I am now pursuing a PhD in Mathematics and Applied Science. I lecture in the Department of Information Systems, Faculty of Engineering, at Universitas Abulyatama, Aceh Besar.</p>
+      <p>My research focuses on developing and improving QSRR and QSAR models with machine learning. I also work on deep learning for image recognition and forecasting, molecular docking, cheminformatics and econometrics.</p>
+    </div>
+  </section>
 
-            // Dark mode toggle
-            const themeToggle = document.getElementById('theme-toggle');
-            const themeIcon = document.getElementById('theme-icon');
-            const htmlEl = document.documentElement;
+  <section id="research">
+    <h2>Research</h2>
+    <ul class="areas">
+      <li><h3>Machine learning in drug discovery</h3><p>QSRR/QSAR modeling and molecular property prediction</p></li>
+      <li><h3>Data science and intelligent systems</h3><p>Data analytics, decision support and applied AI</p></li>
+      <li><h3>Explainable artificial intelligence</h3><p>Interpretable and transparent machine learning models</p></li>
+    </ul>
+  </section>
 
-            function applyTheme(theme) {
-                if (theme === 'dark') {
-                    htmlEl.classList.add('dark');
-                    themeIcon.classList.remove('fa-moon');
-                    themeIcon.classList.add('fa-sun');
-                } else {
-                    htmlEl.classList.remove('dark');
-                    themeIcon.classList.remove('fa-sun');
-                    themeIcon.classList.add('fa-moon');
-                }
-            }
+  <section id="cv">
+    <h2>Curriculum vitae</h2>
+    <div class="cv-cols">
+      <div><h3>Experience</h3><ul class="cv">
+        <li class="now"><strong>Lecturer</strong><span>Department of Information Systems, Universitas Abulyatama</span><span>2024 – Present</span></li>
+        <li class="now"><strong>Associate Researcher</strong><span>PT. Graha Primera Saintifika</span><span>2023 – Present</span></li>
+        <li class="now"><strong>Managing Editor</strong><span>PT. Heca Sentra Analitika</span><span>2023 – Present</span></li>
+      </ul></div>
+      <div><h3>Education</h3><ul class="cv">
+        <li class="now"><strong>PhD in Mathematics and Applied Science</strong><span>Universitas Syiah Kuala</span><span>2026 – Present</span></li>
+        <li><strong>Master's in Artificial Intelligence</strong><span>Universitas Syiah Kuala</span><span>2022 – 2024</span></li>
+        <li><strong>Bachelor's in Informatics</strong><span>Universitas Syiah Kuala</span><span>2014 – 2020</span></li>
+      </ul></div>
+    </div>
+  </section>
 
-            const savedTheme = localStorage.getItem('theme') || 'light';
-            applyTheme(savedTheme);
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <div class="courses">
+      <div>
+      <details name="course"><summary>Artificial Intelligence</summary><p>How machines solve problems: search, knowledge representation, reasoning and an introduction to machine learning.</p></details>
+      <details name="course"><summary>Computer Graphics</summary><p>How images are created by computer: 2D and 3D objects, transformations, color, lighting and rendering.</p></details>
+      <details name="course"><summary>Data Mining</summary><p>Finding patterns in data: preprocessing, classification, clustering, association rules and model evaluation.</p></details>
+      <details name="course"><summary>Digital Image Processing</summary><p>Improving and analyzing images: enhancement, filtering, segmentation and feature extraction.</p></details>
+      </div>
+      <div>
+      <details name="course"><summary>Digital Transformation</summary><p>How organizations use digital technology to change their processes, services and business models.</p></details>
+      <details name="course"><summary>Information Retrieval</summary><p>How search systems work: indexing, ranking and measuring the quality of results.</p></details>
+      <details name="course"><summary>Natural Language Processing</summary><p>Working with human language: text preprocessing, representation, classification and language models.</p></details>
+      <details name="course"><summary>Statistics and Probability</summary><p>Describing data and handling uncertainty: distributions, estimation and hypothesis testing.</p></details>
+      </div>
+    </div>
+  </section>
 
-            themeToggle.addEventListener('click', () => {
-                const newTheme = htmlEl.classList.contains('dark') ? 'light' : 'dark';
-                localStorage.setItem('theme', newTheme);
-                applyTheme(newTheme);
-            });
+  <section id="publications">
+    <h2>Publications</h2>
+    <div>
+      <div class="filters">
+        <input type="search" id="search" placeholder="Search title, author or journal" aria-label="Search publications">
+        <select id="year" aria-label="Year"><option value="">All years</option></select>
+      </div>
+      <p id="status" role="status">Loading publications...</p>
+      <ul id="list"></ul>
+      <button class="btn" id="more" hidden>Show more publications</button>
+    </div>
+  </section>
+</main>
 
-            // Burger menu toggle
-            const menuToggle = document.getElementById('menu-toggle');
-            const navMenu = document.getElementById('nav-menu');
-            menuToggle.addEventListener('click', () => {
-                navMenu.classList.toggle('hidden');
-                navMenu.classList.toggle('flex');
-                navMenu.classList.toggle('flex-col');
-                navMenu.classList.toggle('absolute');
-                navMenu.classList.toggle('top-16');
-                navMenu.classList.toggle('left-0');
-                navMenu.classList.toggle('w-full');
-                navMenu.classList.toggle('bg-white');
-                navMenu.classList.toggle('shadow-md');
-                navMenu.classList.toggle('px-4');
-                navMenu.classList.toggle('py-3');
-                navMenu.classList.toggle('z-50');
-            });
-            // Close menu when a nav link is clicked
-            navMenu.querySelectorAll('a').forEach(link => {
-                link.addEventListener('click', () => {
-                    if (window.innerWidth < 768) {
-                        navMenu.classList.add('hidden');
-                        navMenu.classList.remove('flex','flex-col','absolute','top-16','left-0','w-full','bg-white','shadow-md','px-4','py-3','z-50');
-                    }
-                });
-            });
+<footer><div class="wrap">&copy; <span id="copy">2026</span> Teuku Rizky Noviandy. Aceh, Indonesia.</div></footer>
 
-            // Last updated timestamp (from latest commit on the repo)
-            fetch('https://api.github.com/repos/trizkynoviandy/trizkynoviandy.github.io/commits?per_page=1')
-                .then(res => res.json())
-                .then(commits => {
-                    if (Array.isArray(commits) && commits.length > 0) {
-                        const date = new Date(commits[0].commit.committer.date);
-                        document.getElementById('last-updated').textContent =
-                            `Last updated: ${date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}`;
-                    }
-                })
-                .catch(() => {
-                    // Silently ignore if API is unavailable
-                });
-    
-            const container = document.getElementById('publications-container');
-            const noResults = document.getElementById('pub-no-results');
-            const searchInput = document.getElementById('pub-search');
-            const yearFilter = document.getElementById('pub-year-filter');
+<script>
+const $ = id => document.getElementById(id);
+$('copy').textContent = new Date().getFullYear();
 
-            container.innerHTML = '<p class="text-gray-400 text-sm">Loading publications from Semantic Scholar...</p>';
+const root = document.documentElement;
+function setTheme(dark) {
+    root.classList.toggle('dark', dark);
+    $('theme').firstElementChild.className = 'fa-solid ' + (dark ? 'fa-sun' : 'fa-moon');
+}
+try { setTheme(localStorage.getItem('theme') === 'dark'); } catch (e) {}
+$('theme').onclick = () => {
+    setTheme(!root.classList.contains('dark'));
+    try { localStorage.setItem('theme', root.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+};
 
-            // Step 1: get author ID
-            fetch('https://api.semanticscholar.org/graph/v1/author/search?query=Teuku+Rizky+Noviandy&fields=name,citationCount,hIndex,paperCount')
-                .then(r => r.json())
-                .then(res => {
-                    const author = res.data && res.data[0];
-                    if (!author) throw new Error('Author not found');
+function setMenu(open) {
+    $('nav').classList.toggle('open', open);
+    $('menu').setAttribute('aria-expanded', open);
+}
+$('menu').onclick = () => setMenu(!$('nav').classList.contains('open'));
+$('nav').onclick = e => { if (e.target.closest('a')) setMenu(false); };
 
-                    // Fill impact metrics
-                    document.getElementById('m-citations').textContent = author.citationCount ?? '—';
-                    document.getElementById('m-hindex').textContent = author.hIndex ?? '—';
-                    document.getElementById('m-papers').textContent = author.paperCount ?? '—';
+const S2 = 'https://api.semanticscholar.org/graph/v1';
+const CACHE_KEY = 'publications-cache';
 
-                    // Step 2: fetch papers
-                    return fetch(`https://api.semanticscholar.org/graph/v1/author/${author.authorId}/papers?fields=title,year,venue,externalIds,authors&limit=100`);
-                })
-                .then(r => r.json())
-                .then(res => {
-                    const papers = (res.data || []).filter(p => p.year);
-
-                    // Normalise to same shape as old JSON
-                    const data = papers.map(p => ({
-                        title: p.title,
-                        year: p.year,
-                        journal: p.venue || 'N/A',
-                        authors: (p.authors || []).map(a => a.name),
-                        link: p.externalIds?.DOI
-                            ? `https://doi.org/${p.externalIds.DOI}`
-                            : p.externalIds?.ArXiv
-                                ? `https://arxiv.org/abs/${p.externalIds.ArXiv}`
-                                : '#'
-                    })).sort((a, b) => b.year - a.year);
-
-                    // Populate year filter
-                    const allYears = [...new Set(data.map(p => p.year))].sort((a, b) => b - a);
-                    yearFilter.innerHTML = '<option value="">All Years</option>';
-                    allYears.forEach(y => {
-                        const opt = document.createElement('option');
-                        opt.value = y; opt.textContent = y;
-                        yearFilter.appendChild(opt);
-                    });
-
-                    function renderPublications() {
-                        const query = searchInput.value.trim().toLowerCase();
-                        const selectedYear = yearFilter.value;
-
-                        const filtered = data.filter(pub => {
-                            const matchesYear = !selectedYear || String(pub.year) === selectedYear;
-                            if (!matchesYear) return false;
-                            if (!query) return true;
-                            const authors = Array.isArray(pub.authors) ? pub.authors.join(', ') : '';
-                            return `${pub.title} ${pub.journal} ${authors}`.toLowerCase().includes(query);
-                        });
-
-                        container.innerHTML = '';
-                        if (filtered.length === 0) { noResults.classList.remove('hidden'); return; }
-                        noResults.classList.add('hidden');
-
-                        const grouped = filtered.reduce((acc, pub) => {
-                            acc[pub.year] = acc[pub.year] || [];
-                            acc[pub.year].push(pub);
-                            return acc;
-                        }, {});
-
-                        Object.keys(grouped).sort((a, b) => b - a).forEach((year, index) => {
-                            const section = document.createElement('div');
-                            section.className = 'border rounded-lg shadow-md p-4';
-
-                            const header = document.createElement('h3');
-                            header.className = 'text-2xl font-bold cursor-pointer flex justify-between items-center';
-                            header.innerHTML = `${year} <button class="toggle-btn text-blue-500">${index === 0 ? 'Hide' : 'Show'}</button>`;
-
-                            const list = document.createElement('ul');
-                            list.className = 'space-y-2 mt-4';
-                            list.style.display = index === 0 ? 'block' : 'none';
-
-                            grouped[year].forEach(pub => {
-                                const authors = Array.isArray(pub.authors)
-                                    ? pub.authors.map(a => {
-                                        const lower = a.toLowerCase();
-                                        if (lower.includes('noviandy') || lower.includes('teuku rizky')) {
-                                            return `<strong>${a}</strong>`;
-                                        }
-                                        return a;
-                                    }).join(', ')
-                                    : 'Unknown Authors';
-                                const item = document.createElement('li');
-                                item.className = 'p-4 bg-gray-200 rounded-lg';
-                                item.innerHTML = `${authors}. (${pub.year}). ${pub.title}. <em>${pub.journal}</em>.${pub.link !== '#' ? ` <a href="${pub.link}" class="text-blue-500" target="_blank">[Full Text]</a>` : ''}`;
-                                list.appendChild(item);
-                            });
-
-                            header.addEventListener('click', () => {
-                                const visible = list.style.display === 'block';
-                                list.style.display = visible ? 'none' : 'block';
-                                header.querySelector('.toggle-btn').textContent = visible ? 'Show' : 'Hide';
-                            });
-
-                            section.appendChild(header);
-                            section.appendChild(list);
-                            container.appendChild(section);
-                        });
-                    }
-
-                    renderPublications();
-                    searchInput.addEventListener('input', renderPublications);
-                    yearFilter.addEventListener('change', renderPublications);
-
-                    // Bar chart
-                    const chartYears = [...new Set(data.map(p => p.year))].sort((a, b) => a - b);
-                    const publicationCounts = chartYears.map(y => data.filter(p => p.year === y).length);
-                    const ctx = document.getElementById('publicationChart').getContext('2d');
-                    const barGradient = ctx.createLinearGradient(0, 0, 0, 300);
-                    barGradient.addColorStop(0, 'rgba(13,148,136,0.85)');
-                    barGradient.addColorStop(1, 'rgba(13,148,136,0.15)');
-                    new Chart(ctx, {
-                        type: 'bar',
-                        data: {
-                            labels: chartYears,
-                            datasets: [{ label: 'Publications', data: publicationCounts, backgroundColor: barGradient, borderColor: 'rgba(13,148,136,1)', borderWidth: 1, borderRadius: 6 }]
-                        },
-                        options: {
-                            responsive: true,
-                            scales: { y: { beginAtZero: true, ticks: { stepSize: 1 } } },
-                            plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => `${c.raw} publication${c.raw > 1 ? 's' : ''}` } } }
-                        }
-                    });
-                })
-                .catch(err => {
-                    console.error('Semantic Scholar error:', err);
-                    container.innerHTML = '<p class="text-red-500 text-sm">Gagal memuat publikasi dari Semantic Scholar. Coba refresh halaman.</p>';
-                });
-        });
-
-        // Active nav highlight on scroll
-        const navLinks = document.querySelectorAll('#nav-menu a[href^="#"]');
-        const sections = Array.from(navLinks).map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
-        function updateActiveNav() {
-            let current = '';
-            sections.forEach(sec => {
-                if (window.scrollY >= sec.offsetTop - 100) current = sec.id;
-            });
-            navLinks.forEach(a => {
-                a.classList.toggle('nav-active', a.getAttribute('href') === '#' + current);
-            });
+// Retry with increasing delays: the free API often rejects requests when busy
+async function fetchRetry(url, tries = 4) {
+    for (let i = 0; ; i++) {
+        try {
+            const res = await fetch(url);
+            if (res.ok) return await res.json();
+            throw new Error(`HTTP ${res.status}`);
+        } catch (err) {
+            if (i >= tries - 1) throw err;
+            await new Promise(done => setTimeout(done, 1000 * 2 ** i));
         }
-        window.addEventListener('scroll', updateActiveNav);
-        updateActiveNav();
-        // Fade-in on scroll via Intersection Observer
-        const fadeEls = document.querySelectorAll('.fade-in');
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.1 });
-        fadeEls.forEach(el => observer.observe(el));
-        // Reading progress bar
-        const progressBar = document.getElementById('progress-bar');
-        function updateProgress() {
-            const scrollTop = window.scrollY;
-            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-            progressBar.style.width = (scrollTop / docHeight * 100) + '%';
-        }
-        window.addEventListener('scroll', updateProgress);
+    }
+}
 
-        // Back-to-top button
-        const backToTop = document.getElementById('back-to-top');
-        window.addEventListener('scroll', () => {
-            backToTop.classList.toggle('visible', window.scrollY > 300);
-        });
-        backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+async function fetchLive() {
+    const search = await fetchRetry(`${S2}/author/search?query=Teuku+Rizky+Noviandy&fields=name,citationCount,hIndex,paperCount`);
+    const author = search.data && search.data[0];
+    if (!author) throw new Error('Author not found');
+    const res = await fetchRetry(`${S2}/author/${author.authorId}/papers?fields=title,year,venue,externalIds,authors&limit=1000`);
+    return { author, papers: res.data || [] };
+}
 
-    </script>
-   
+async function loadPublications() {
+    // 1. Copy saved in the repository (updated by GitHub Actions)
+    try {
+        const res = await fetch('data/publications.json', { cache: 'no-cache' });
+        if (res.ok) return await res.json();
+    } catch (err) { /* fall through */ }
+
+    // 2. Live API, saving a copy in this browser in case it fails next time
+    try {
+        const live = await fetchLive();
+        try { localStorage.setItem(CACHE_KEY, JSON.stringify(live)); } catch (err) {}
+        return live;
+    } catch (err) {
+        const saved = localStorage.getItem(CACHE_KEY);
+        if (saved) return JSON.parse(saved);
+        throw err;
+    }
+}
+
+const escapeHtml = value => String(value).replace(/[&<>"']/g,
+    c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+
+let papers = [], limit = 10, animate = true;
+
+function render() {
+    const q = $('search').value.trim().toLowerCase(), year = $('year').value;
+    const found = papers.filter(p => (!year || String(p.year) === year) &&
+        `${p.title} ${p.venue} ${p.names.join(' ')}`.toLowerCase().includes(q));
+    $('list').innerHTML = found.slice(0, limit).map(p => {
+        const names = p.names.map(n => /noviandy|teuku rizky/i.test(n) ? `<strong>${escapeHtml(n)}</strong>` : escapeHtml(n)).join(', ');
+        const title = escapeHtml(p.title);
+        return `<li><h3>${p.link ? `<a href="${escapeHtml(p.link)}" target="_blank" rel="noopener">${title}</a>` : title}</h3>
+            <p>${names}</p><p>${p.venue ? `<em>${escapeHtml(p.venue)}</em>, ` : ''}${p.year}</p></li>`;
+    }).join('');
+    $('status').textContent = found.length ? `Showing ${Math.min(limit, found.length)} of ${found.length}` : 'No publications match your search.';
+    $('more').hidden = found.length <= limit;
+    document.querySelectorAll('#chart g').forEach(g => g.setAttribute('aria-pressed', g.dataset.year === year));
+}
+
+// Each year is a peak whose height is its paper count
+function drawChart() {
+    if (!papers.length) return;
+    const svg = $('chart'), W = svg.clientWidth, H = 220, base = H - 28, top = 34;
+    const years = papers.map(p => p.year), first = Math.min(...years), last = Math.max(...years);
+    const counts = [];
+    for (let y = first; y <= last; y++) counts.push({ y, n: years.filter(v => v === y).length });
+    const step = W / counts.length, max = Math.max(...counts.map(c => c.n));
+    const x = i => step * (i + .5), sigma = step * .13;
+    const height = px => counts.reduce((s, c, i) => s + c.n * Math.exp(-((px - x(i)) ** 2) / (2 * sigma ** 2)), 0);
+    const py = v => base - v / max * (base - top);
+    let d = `M0 ${base}`;
+    for (let px = 0; px <= W; px += 2) d += `L${px} ${py(height(px)).toFixed(1)}`;
+    d += `L${W} ${base}`;
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    svg.innerHTML = `<path class="area" d="${d}Z"/><line class="axis" x1="0" x2="${W}" y1="${base}" y2="${base}"/>
+        <path class="trace${animate ? ' draw' : ''}" pathLength="1" d="${d}"/>` +
+        counts.map((c, i) => `<g data-year="${c.y}" tabindex="0" role="button" aria-label="${c.y}: ${c.n} publications">
+            <rect x="${x(i) - step / 2}" y="0" width="${step}" height="${H}"/>
+            <circle cx="${x(i)}" cy="${py(c.n)}" r="5"/>
+            <text x="${x(i)}" y="${py(c.n) - 12}">${c.n}</text>
+            <text x="${x(i)}" y="${H - 6}">${step < 44 ? "'" + String(c.y).slice(2) : c.y}</text></g>`).join('');
+    animate = false;
+}
+
+function pickYear(e) {
+    const g = e.target.closest('g');
+    if (!g || (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ')) return;
+    e.preventDefault();
+    const has = [...$('year').options].some(o => o.value === g.dataset.year);
+    if (!has) return;
+    $('year').value = g.dataset.year; $('search').value = ''; limit = 10;
+    render();
+    $('publications').scrollIntoView();
+}
+$('chart').addEventListener('click', pickYear);
+$('chart').addEventListener('keydown', pickYear);
+$('search').oninput = $('year').onchange = () => { limit = 10; render(); };
+$('more').onclick = () => { limit += 20; render(); };
+addEventListener('resize', () => { drawChart(); render(); });
+
+loadPublications().then(({ author, papers: all }) => {
+    $('m-citations').textContent = author.citationCount ?? '—';
+    $('m-hindex').textContent = author.hIndex ?? '—';
+    $('m-papers').textContent = author.paperCount ?? '—';
+    papers = all.filter(p => p.year).map(p => ({
+        title: p.title, year: p.year, venue: p.venue || '',
+        names: (p.authors || []).map(a => a.name),
+        link: p.externalIds?.DOI ? `https://doi.org/${p.externalIds.DOI}`
+            : p.externalIds?.ArXiv ? `https://arxiv.org/abs/${p.externalIds.ArXiv}` : ''
+    })).sort((a, b) => b.year - a.year);
+    [...new Set(papers.map(p => p.year))].forEach(y => $('year').add(new Option(y, y)));
+    drawChart(); render();
+}).catch(err => {
+    console.error(err);
+    $('status').innerHTML = 'Failed to load publications from Semantic Scholar. Refresh the page, or view them on <a href="https://scholar.google.com/citations?user=zL10IUEAAAAJ&hl=en">Google Scholar</a>.';
+});
+</script>
 </body>
 </html>
